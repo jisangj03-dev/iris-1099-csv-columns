@@ -5,7 +5,7 @@ The header rows of the tax year 2025 CSV templates the IRS publishes for its IRI
 - [1099-NEC header row](1099-NEC-ty2025-header.csv), 54 columns
 - [1099-MISC header row](1099-MISC-ty2025-header.csv), 64 columns
 
-These are for reading and comparing. For filing, use the template from your own IRIS account. As of December 22, 2026, the [IRS page](https://www.irs.gov/filing/e-file-information-returns-with-iris) lists templates for tax years 2022 to 2025. The 2026 forms add boxes, so check the 2026 header row against this one before you rely on it.
+These are for reading and comparing. For filing, use the template from your own IRIS account: the IRS says headers must match it exactly, [including spaces, commas and spelling](https://www.irs.gov/pub/irs-efile/iris-working-group-meeting-03122025.pdf) (page 11). As of December 22, 2026, the [IRS page](https://www.irs.gov/filing/e-file-information-returns-with-iris) lists templates for tax years 2022 to 2025. The 2026 forms add boxes, so check the 2026 header row against this one before you rely on it.
 
 ## Where a normal export doesn't fit
 
