@@ -1,0 +1,154 @@
+# IRIS 1099 CSV template columns (1099-NEC and 1099-MISC)
+
+The header rows of the tax year 2025 CSV templates the IRS publishes for its IRIS Taxpayer Portal, as plain text you can diff and search.
+
+- [1099-NEC header row](1099-NEC-ty2025-header.csv), 54 columns
+- [1099-MISC header row](1099-MISC-ty2025-header.csv), 64 columns
+
+These are for reading and comparing. For filing, use the template from your own IRIS account. As of December 22, 2026, the [IRS page](https://www.irs.gov/filing/e-file-information-returns-with-iris) lists templates for tax years 2022 to 2025. The 2026 forms add boxes, so check the 2026 header row against this one before you rely on it.
+
+## Where a normal export doesn't fit
+
+- An EIN is written XX-XXXXXXX and an SSN XXX-XX-XXXX. Excel drops leading zeros when it reads the column as a number.
+- ZIP codes in New England and New Jersey lose their leading zero the same way.
+- Business names and personal names go in different columns. Accounting exports usually have one name column.
+- One CSV holds up to 250 records, and the portal submits up to 100 forms at a time ([Pub 5717](https://www.irs.gov/pub/irs-pdf/p5717.pdf)).
+- Submitted forms are real returns, so don't press submit on a test.
+
+## If you're starting from a vendor list
+
+I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
+
+It hasn't been tested inside a live IRIS account yet. If you try it and IRIS rejects something, please open an issue with the error text. Don't post names or tax IDs.
+
+The [web version](https://vendor-1099-csv.musunsai.workers.dev/iris-csv-template?ref=github) shows the same columns with their spreadsheet letters, plus notes on tax IDs, names, addresses and amounts.
+
+Below, an asterisk (\*) means the header has one in the IRS template. A column without it isn't always optional: a business still needs a business name, and a person needs a first and last name.
+
+## 1099-NEC columns
+
+1. Form Type
+2. Tax Year
+3. Payer TIN Type\*
+4. Payer Taxpayer ID Number\*
+5. Payer Name Type\*
+6. Payer Business or Entity Name Line 1
+7. Payer Business or Entity Name Line 2
+8. Payer First Name
+9. Payer Middle Name
+10. Payer Last Name (Surname)
+11. Payer Suffix
+12. Payer Country\*
+13. Payer Address Line 1\*
+14. Payer Address Line 2
+15. Payer City/Town\*
+16. Payer State/Province/Territory\*
+17. Payer ZIP/Postal Code\*
+18. Payer Phone Type
+19. Payer Phone
+20. Recipient TIN Type
+21. Recipient Taxpayer ID Number
+22. Recipient Name Type\*
+23. Recipient Business or Entity Name Line 1
+24. Recipient Business or Entity Name Line 2
+25. Recipient First Name
+26. Recipient Middle Name
+27. Recipient Last Name (Surname)
+28. Recipient Suffix
+29. Recipient Country\*
+30. Recipient Address Line 1\*
+31. Recipient Address Line 2
+32. Recipient City/Town\*
+33. Recipient State/Province/Territory\*
+34. Recipient ZIP/Postal Code\*
+35. Office Code
+36. Form Account Number
+37. 2nd TIN Notice
+38. Box 1 - Nonemployee Compensation
+39. Box 2 - Payer made direct sales totaling $5,000 or more of consumer products to a recipient for resale
+40. Box 3 - Excess golden parachute payments
+41. Box 4 - Federal income tax withheld
+42. Combined Federal/State Filing (CF/SF)
+43. State 1
+44. State 1 - State Tax Withheld
+45. State 1 - State/Payer state number
+46. State 1 - State income
+47. State 1 - Local income tax withheld
+48. State 1 - Special Data Entries
+49. State 2
+50. State 2 - State Tax Withheld
+51. State 2 - State/Payer state number
+52. State 2 - State income
+53. State 2 - Local income tax withheld
+54. State 2 - Special Data Entries
+
+## 1099-MISC columns
+
+1. Form Type
+2. Tax Year
+3. Payer TIN Type\*
+4. Payer Taxpayer ID Number\*
+5. Payer Name Type\*
+6. Payer Business or Entity Name Line 1
+7. Payer Business or Entity Name Line 2
+8. Payer First Name
+9. Payer Middle Name
+10. Payer Last Name (Surname)
+11. Payer Suffix
+12. Payer Country\*
+13. Payer Address Line 1\*
+14. Payer Address Line 2
+15. Payer City/Town\*
+16. Payer State/Province/Territory\*
+17. Payer ZIP/Postal Code\*
+18. Payer Phone Type
+19. Payer Phone
+20. Recipient TIN Type
+21. Recipient Taxpayer ID Number
+22. Recipient Name Type\*
+23. Recipient Business or Entity Name Line 1
+24. Recipient Business or Entity Name Line 2
+25. Recipient First Name
+26. Recipient Middle Name
+27. Recipient Last Name (Surname)
+28. Recipient Suffix
+29. Recipient Country\*
+30. Recipient Address Line 1\*
+31. Recipient Address Line 2
+32. Recipient City/Town\*
+33. Recipient State/Province/Territory\*
+34. Recipient ZIP/Postal Code\*
+35. Office Code
+36. Form Account Number
+37. FATCA Filing Requirements
+38. 2nd TIN Notice
+39. Box 1 - Rents
+40. Box 2 - Royalties
+41. Box 3 - Other income
+42. Box 4 - Federal income tax withheld
+43. Box 5 - Fishing boat proceeds
+44. Box 6 - Medical and health care payments
+45. Box 7 - Direct sales of $5,000 or more of consumer products to a recipient for resale
+46. Box 8 - Substitute payments in lieu of dividends or interest
+47. Box 9 - Crop insurance proceeds
+48. Box 10 - Gross proceeds paid to an attorney
+49. Box 11 - Fish purchased for resale
+50. Box 12 - Section 409A deferrals
+51. Box 15 - Nonqualified deferred compensation
+52. Combined Federal/State Filing (CF/SF)
+53. State 1
+54. State 1 - State Tax Withheld
+55. State 1 - State/Payer state number
+56. State 1 - State income
+57. State 1 - Local income tax withheld
+58. State 1 - Special Data Entries
+59. State 2
+60. State 2 - State Tax Withheld
+61. State 2 - State/Payer state number
+62. State 2 - State income
+63. State 2 - Local income tax withheld
+64. State 2 - Special Data Entries
+
+---
+
+Not affiliated with the IRS, Intuit or Xero. This is about file layout and isn't tax advice.
