@@ -23,7 +23,7 @@ The IRS says FIRE [no longer accepts information returns](https://www.irs.gov/e-
 node read-fire.mjs file.txt > payees.csv
 ```
 
-The positions come from [Publication 1220](https://www.irs.gov/pub/irs-pdf/p1220.pdf). I've only run it on made-up records, so compare the output with your original forms. The output has full tax IDs in it; keep it off shared drives.
+How the format works: [reading an old FIRE file](reading-a-fire-file.md). The positions come from [Publication 1220](https://www.irs.gov/pub/irs-pdf/p1220.pdf). I've only run it on made-up records, so compare the output with your original forms. The output has full tax IDs in it; keep it off shared drives.
 
 For the IRIS columns instead of a plain list, there's a [browser converter](https://vendor-1099-csv.musunsai.workers.dev/fire-to-iris-csv?ref=github) for 1099-NEC and 1099-MISC. The first 3 records are free and the full file is $19.
 
