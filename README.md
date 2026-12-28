@@ -15,6 +15,18 @@ These are for reading and comparing. For filing, use the template from your own 
 - One CSV holds up to 250 records, and the portal submits up to 100 forms at a time ([Pub 5717](https://www.irs.gov/pub/irs-pdf/p5717.pdf)).
 - Submitted forms are real returns, so don't press submit on a test.
 
+## If you have an old FIRE file
+
+The IRS says FIRE [no longer accepts information returns](https://www.irs.gov/e-file-providers/filing-information-returns-electronically-fire), and IRIS doesn't read its 750-character records. [read-fire.mjs](read-fire.mjs) lists the payees in a FIRE file as a plain CSV you can open in Excel (free, needs Node.js):
+
+```
+node read-fire.mjs file.txt > payees.csv
+```
+
+The positions come from [Publication 1220](https://www.irs.gov/pub/irs-pdf/p1220.pdf). I've only run it on made-up records, so compare the output with your original forms. The output has full tax IDs in it; keep it off shared drives.
+
+For the IRIS columns instead of a plain list, there's a [browser converter](https://vendor-1099-csv.musunsai.workers.dev/fire-to-iris-csv?ref=github) for 1099-NEC and 1099-MISC. The first 3 records are free and the full file is $19.
+
 ## If you're starting from a vendor list
 
 I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
