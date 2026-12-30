@@ -31,9 +31,13 @@ For the IRIS columns instead of a plain list, there's a [browser converter](http
 
 I also put up a [free checker](https://vendor-1099-csv.musunsai.workers.dev/iris-csv-error?ref=github) that lists the rows and columns that break the IRS formatting rules: headings, hidden commas, line breaks, ZIPs, tax IDs, amounts. The file is read in your browser and isn't uploaded. It uses the tax year 2025 rules.
 
+## State uploads that take the same file
+
+Arkansas and Massachusetts want their own 1099-NEC and 1099-MISC upload and accept the IRIS CSV layout, with the State 1 columns filled in. [Rules and official links](https://vendor-1099-csv.musunsai.workers.dev/state-1099-csv?ref=github), read on December 30, 2026. We haven't uploaded a file to either state yet.
+
 ## If you're starting from a vendor list
 
-I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded. It's also a [Chrome extension](https://chromewebstore.google.com/detail/1099-csv-for-iris-vendor/bgffhgfgnpchlneckfpoibmafcolnhjc).
+I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
 
 It hasn't been tested inside a live IRIS account yet. If you try it and IRIS rejects something, please open an issue with the error text. Don't post names or tax IDs.
 
