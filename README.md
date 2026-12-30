@@ -39,6 +39,10 @@ Arkansas and Massachusetts want their own 1099-NEC and 1099-MISC upload and acce
 
 Addresses are in the Vendor Contact List and payments are in the 1099 Transaction Detail Report, so neither export is enough alone. [How to join the two](https://vendor-1099-csv.musunsai.workers.dev/quickbooks-1099-iris-csv?ref=github). Tested on made-up files in that layout, not on a real export.
 
+## If you file a different form
+
+The IRS publishes separate CSV layouts for the other information returns. I set up [one page per form](https://vendor-1099-csv.musunsai.workers.dev/iris-csv?ref=github) for 21 of them, including 1099-INT, 1099-DIV, 1099-R, 1099-S, 1098, 1098-T and W-2G. Each page lists the columns and turns a spreadsheet into that layout. It needs the blank template you download from the IRIS portal, because the headings have to match it exactly. The first 3 records are free and a full file is $19. I haven't tested these files with a live IRIS account.
+
 ## If you're starting from a vendor list
 
 I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
