@@ -35,6 +35,10 @@ I also put up a [free checker](https://vendor-1099-csv.musunsai.workers.dev/iris
 
 Arkansas and Massachusetts want their own 1099-NEC and 1099-MISC upload and accept the IRIS CSV layout, with the State 1 columns filled in. [Rules and official links](https://vendor-1099-csv.musunsai.workers.dev/state-1099-csv?ref=github), read on December 30, 2026. We haven't uploaded a file to either state yet.
 
+## If your vendors are in QuickBooks Online
+
+Addresses are in the Vendor Contact List and payments are in the 1099 Transaction Detail Report, so neither export is enough alone. [How to join the two](https://vendor-1099-csv.musunsai.workers.dev/quickbooks-1099-iris-csv?ref=github). Tested on made-up files in that layout, not on a real export.
+
 ## If you're starting from a vendor list
 
 I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
