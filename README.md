@@ -27,6 +27,10 @@ How the format works: [reading an old FIRE file](reading-a-fire-file.md). The po
 
 For the IRIS columns instead of a plain list, there's a [browser converter](https://vendor-1099-csv.musunsai.workers.dev/fire-to-iris-csv?ref=github) for 1099-NEC and 1099-MISC. The first 3 records are free and the full file is $19.
 
+## If IRIS rejects the file you filled in
+
+I also put up a [free checker](https://vendor-1099-csv.musunsai.workers.dev/iris-csv-error?ref=github) that lists the rows and columns that break the IRS formatting rules: headings, hidden commas, line breaks, ZIPs, tax IDs, amounts. The file is read in your browser and isn't uploaded. It uses the tax year 2025 rules.
+
 ## If you're starting from a vendor list
 
 I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded. It's also a [Chrome extension](https://chromewebstore.google.com/detail/1099-csv-for-iris-vendor/bgffhgfgnpchlneckfpoibmafcolnhjc).
