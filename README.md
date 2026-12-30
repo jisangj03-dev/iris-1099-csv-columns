@@ -1,4 +1,4 @@
-# IRIS 1099 CSV template columns (1099-NEC and 1099-MISC)
+# IRIS CSV template columns: 1099-NEC, 1099-MISC, 1099-INT, 1099-DIV and 19 more
 
 The header rows of the tax year 2025 CSV templates the IRS publishes for its IRIS Taxpayer Portal, as plain text you can diff and search.
 
@@ -38,6 +38,34 @@ Arkansas and Massachusetts want their own 1099-NEC and 1099-MISC upload and acce
 ## If your vendors are in QuickBooks Online
 
 Addresses are in the Vendor Contact List and payments are in the 1099 Transaction Detail Report, so neither export is enough alone. [How to join the two](https://vendor-1099-csv.musunsai.workers.dev/quickbooks-1099-iris-csv?ref=github). Tested on made-up files in that layout, not on a real export.
+
+## Columns for the other forms
+
+Tax year 2025, from the IRS formatting guidelines. Each file lists every column in order with its format.
+
+| Form | What it reports | Columns |
+|---|---|---:|
+| [Form 1098](forms/1098.md) | Mortgage interest | 54 |
+| [1098-E](forms/1098-e.md) | Student loan interest | 35 |
+| [1098-T](forms/1098-t.md) | Tuition | 38 |
+| [1099-A](forms/1099-a.md) | Abandoned or acquired property | 41 |
+| [1099-B](forms/1099-b.md) | Broker proceeds | 59 |
+| [1099-C](forms/1099-c.md) | Canceled debt | 43 |
+| [1099-DIV](forms/1099-div.md) | Dividends | 69 |
+| [1099-G](forms/1099-g.md) | Government payments | 59 |
+| [1099-INT](forms/1099-int.md) | Interest | 66 |
+| [1099-K](forms/1099-k.md) | Payment card and third-party network | 72 |
+| [1099-OID](forms/1099-oid.md) | Original issue discount | 62 |
+| [1099-PATR](forms/1099-patr.md) | Cooperative distributions | 68 |
+| [1099-Q](forms/1099-q.md) | Education program payments | 43 |
+| [1099-R](forms/1099-r.md) | Retirement distributions | 67 |
+| [1099-S](forms/1099-s.md) | Real estate proceeds | 42 |
+| [1099-SA](forms/1099-sa.md) | HSA and MSA distributions | 41 |
+| [Form 3921](forms/3921.md) | Incentive stock option exercise | 50 |
+| [Form 3922](forms/3922.md) | Employee stock purchase plan transfer | 44 |
+| [Form 5498](forms/5498.md) | IRA contributions | 64 |
+| [5498-SA](forms/5498-sa.md) | HSA and MSA contributions | 42 |
+| [Form W-2G](forms/w-2g.md) | Gambling winnings | 53 |
 
 ## If you file a different form
 
