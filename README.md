@@ -29,7 +29,7 @@ For the IRIS columns instead of a plain list, there's a [browser converter](http
 
 ## If you're starting from a vendor list
 
-I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded.
+I made [Vendor1099](https://vendor-1099-csv.musunsai.workers.dev/?ref=github), a browser page that reads an Excel, QuickBooks or Xero vendor list, shows which rows need fixing, and writes this layout. Checking is free, and so is a file with your first 3 records. Full downloads cost $19 once for the filing season. Your list isn't uploaded. It's also a [Chrome extension](https://chromewebstore.google.com/detail/1099-csv-for-iris-vendor/bgffhgfgnpchlneckfpoibmafcolnhjc).
 
 It hasn't been tested inside a live IRIS account yet. If you try it and IRIS rejects something, please open an issue with the error text. Don't post names or tax IDs.
 
